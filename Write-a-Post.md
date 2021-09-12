@@ -1,5 +1,5 @@
-hexo new draft "2019-3-21-XxxxYyyyZzzz"
-hexo generate && hexo server --draft
-hexo publish post 2019-3-21-XxxxYyyyZzzz
-hexo generate && hexo server
-hexo deploy
+1. hexo new draft "2019-3-21-XxxxYyyyZzzz"
+2. hexo generate && hexo server --draft
+3. hexo publish post 2019-3-21-XxxxYyyyZzzz
+4. hexo generate && hexo server
+5. hexo deploy
